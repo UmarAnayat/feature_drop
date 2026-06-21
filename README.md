@@ -67,4 +67,4 @@ flutter test
 
 ## License
 
-MIT
+MIT © [Umar Anayat](https://github.com/UmarAnayat)
